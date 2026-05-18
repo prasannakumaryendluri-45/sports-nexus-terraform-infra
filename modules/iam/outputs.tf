@@ -1,7 +1,7 @@
-output "access_key" {
-  value = aws_iam_access_key.jenkins_key.id
+output "eks_role_arn" {
+  value = aws_iam_role.eks_cluster_role.arn
 }
 
-output "secret_key" {
-  value = aws_iam_access_key.jenkins_key.secret
+output "node_role_arn" {
+  value = aws_iam_role.eks_node_role.arn
 }

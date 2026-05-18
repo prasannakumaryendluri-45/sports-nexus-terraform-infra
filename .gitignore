@@ -1,4 +1,18 @@
-.terraform/
+# Terraform
 *.tfstate
-*.tfstate.backup
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# SSH Keys
+*.pem
+
+# Logs
 *.log
+
+# IDE
+.vscode/
+.idea/
+
+# Sensitive
+terraform.tfvars
